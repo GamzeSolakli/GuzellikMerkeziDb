@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|c:\\users\\solak\\onedrive\\masa\u00FCst\u00FC\\guzellikmerkezidb\\frm\u0130slemler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|solutionrelative:frm\u0130slemler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\frmpersonel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|solutionrelative:frmpersonel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|solutionrelative:frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\frmanasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|solutionrelative:frmanasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\frm\u0130slemler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|solutionrelative:frm\u0130slemler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\frmbaglanti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|solutionrelative:frmbaglanti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2D70B6A-ABB2-421F-9FE7-FA5487787B24}|GuzellikMerkeziDb.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-23T08:09:52.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmBaglanti.cs",
+              "DocumentMoniker": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\FrmBaglanti.cs",
+              "RelativeDocumentMoniker": "FrmBaglanti.cs",
+              "ToolTip": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\FrmBaglanti.cs",
+              "RelativeToolTip": "FrmBaglanti.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T21:04:51.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Frm\u0130slemler.cs",
+              "DocumentMoniker": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\Frm\u0130slemler.cs",
+              "RelativeDocumentMoniker": "Frm\u0130slemler.cs",
+              "ToolTip": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\Frm\u0130slemler.cs",
+              "RelativeToolTip": "Frm\u0130slemler.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAawGIAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T15:14:17.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Frm\u0130slemler.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\Frm\u0130slemler.cs",
+              "RelativeDocumentMoniker": "Frm\u0130slemler.cs",
+              "ToolTip": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\Frm\u0130slemler.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Frm\u0130slemler.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:22:25.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmAnasayfa.cs",
+              "DocumentMoniker": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\FrmAnasayfa.cs",
+              "RelativeDocumentMoniker": "FrmAnasayfa.cs",
+              "ToolTip": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\FrmAnasayfa.cs",
+              "RelativeToolTip": "FrmAnasayfa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:27:41.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmGiris.cs",
+              "DocumentMoniker": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\FrmGiris.cs",
+              "RelativeDocumentMoniker": "FrmGiris.cs",
+              "ToolTip": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\FrmGiris.cs",
+              "RelativeToolTip": "FrmGiris.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:11:20.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYBAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:27:13.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmPersonel.cs",
+              "DocumentMoniker": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\FrmPersonel.cs",
+              "RelativeDocumentMoniker": "FrmPersonel.cs",
+              "ToolTip": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\FrmPersonel.cs",
+              "RelativeToolTip": "FrmPersonel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:15:04.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\solak\\OneDrive\\Masa\u00FCst\u00FC\\GuzellikMerkeziDb\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T12:00:53.282Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
